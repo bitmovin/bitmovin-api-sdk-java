@@ -337,9 +337,6 @@ public enum AnalyticsAttribute {
   HOUR("HOUR"),
   
   
-  INITIAL_TIME_TO_TARGET_LATENCY("INITIAL_TIME_TO_TARGET_LATENCY"),
-  
-  
   IP_ADDRESS("IP_ADDRESS"),
   
   
@@ -347,9 +344,6 @@ public enum AnalyticsAttribute {
   
   
   IS_LIVE("IS_LIVE"),
-  
-  
-  IS_LOW_LATENCY("IS_LOW_LATENCY"),
   
   
   IS_MUTED("IS_MUTED"),
@@ -472,13 +466,7 @@ public enum AnalyticsAttribute {
   TARGET_LATENCY("TARGET_LATENCY"),
   
   
-  TARGET_LATENCY_DELTA("TARGET_LATENCY_DELTA"),
-  
-  
   TIME("TIME"),
-  
-  
-  TIME_TO_TARGET_LATENCY("TIME_TO_TARGET_LATENCY"),
   
   
   USER_ID("USER_ID"),

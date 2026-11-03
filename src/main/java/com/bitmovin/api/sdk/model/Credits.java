@@ -24,6 +24,9 @@ public class Credits {
   @JsonInclude(JsonInclude.Include.NON_EMPTY)
   private List<Song> songs = new ArrayList<Song>();
 
+  @JsonProperty("copyright")
+  private String copyright;
+
 
   public Credits addPersonsItem(Person personsItem) {
     this.persons.add(personsItem);
@@ -31,7 +34,7 @@ public class Credits {
   }
 
   /**
-   * Get persons
+   * Selected people identified in the video credits.
    * @return persons
    */
   public List<Person> getPersons() {
@@ -39,9 +42,10 @@ public class Credits {
   }
 
   /**
-   * Set persons
+   * Selected people identified in the video credits.
    *
    * @param persons
+   *        Selected people identified in the video credits.
    */
   public void setPersons(List<Person> persons) {
     this.persons = persons;
@@ -54,7 +58,7 @@ public class Credits {
   }
 
   /**
-   * Get songs
+   * Songs extracted from recognized credit text, such as opening, ending or insert songs. This is not a list of all music heard in the video.
    * @return songs
    */
   public List<Song> getSongs() {
@@ -62,12 +66,32 @@ public class Credits {
   }
 
   /**
-   * Set songs
+   * Songs extracted from recognized credit text, such as opening, ending or insert songs. This is not a list of all music heard in the video.
    *
    * @param songs
+   *        Songs extracted from recognized credit text, such as opening, ending or insert songs. This is not a list of all music heard in the video.
    */
   public void setSongs(List<Song> songs) {
     this.songs = songs;
+  }
+
+
+  /**
+   * Production copyright year extracted from on-screen credits. Empty, null or omitted when unavailable. This is not the full copyright notice or a determination of rights or licensing. Retains its original value in language-specific results.
+   * @return copyright
+   */
+  public String getCopyright() {
+    return copyright;
+  }
+
+  /**
+   * Production copyright year extracted from on-screen credits. Empty, null or omitted when unavailable. This is not the full copyright notice or a determination of rights or licensing. Retains its original value in language-specific results.
+   *
+   * @param copyright
+   *        Production copyright year extracted from on-screen credits. Empty, null or omitted when unavailable. This is not the full copyright notice or a determination of rights or licensing. Retains its original value in language-specific results.
+   */
+  public void setCopyright(String copyright) {
+    this.copyright = copyright;
   }
 
 
@@ -81,12 +105,13 @@ public class Credits {
     }
     Credits credits = (Credits) o;
     return Objects.equals(this.persons, credits.persons) &&
-        Objects.equals(this.songs, credits.songs);
+        Objects.equals(this.songs, credits.songs) &&
+        Objects.equals(this.copyright, credits.copyright);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(persons, songs);
+    return Objects.hash(persons, songs, copyright);
   }
 
   @Override
@@ -96,6 +121,7 @@ public class Credits {
     
     sb.append("    persons: ").append(toIndentedString(persons)).append("\n");
     sb.append("    songs: ").append(toIndentedString(songs)).append("\n");
+    sb.append("    copyright: ").append(toIndentedString(copyright)).append("\n");
     sb.append("}");
     return sb.toString();
   }

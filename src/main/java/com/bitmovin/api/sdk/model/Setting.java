@@ -25,7 +25,7 @@ public class Setting {
 
 
   /**
-   * Get location
+   * Location of the scene.
    * @return location
    */
   public Location getLocation() {
@@ -33,9 +33,10 @@ public class Setting {
   }
 
   /**
-   * Set location
+   * Location of the scene.
    *
    * @param location
+   *        Location of the scene.
    */
   public void setLocation(Location location) {
     this.location = location;
@@ -43,7 +44,7 @@ public class Setting {
 
 
   /**
-   * Get timeOfDay
+   * Time of day described by the analysis, in free text rather than a fixed vocabulary.
    * @return timeOfDay
    */
   public String getTimeOfDay() {
@@ -51,9 +52,10 @@ public class Setting {
   }
 
   /**
-   * Set timeOfDay
+   * Time of day described by the analysis, in free text rather than a fixed vocabulary.
    *
    * @param timeOfDay
+   *        Time of day described by the analysis, in free text rather than a fixed vocabulary.
    */
   public void setTimeOfDay(String timeOfDay) {
     this.timeOfDay = timeOfDay;
@@ -61,7 +63,7 @@ public class Setting {
 
 
   /**
-   * Get atmosphere
+   * Description of the setting&#39;s atmosphere.
    * @return atmosphere
    */
   public Atmosphere getAtmosphere() {
@@ -69,9 +71,10 @@ public class Setting {
   }
 
   /**
-   * Set atmosphere
+   * Description of the setting&#39;s atmosphere.
    *
    * @param atmosphere
+   *        Description of the setting&#39;s atmosphere.
    */
   public void setAtmosphere(Atmosphere atmosphere) {
     this.atmosphere = atmosphere;

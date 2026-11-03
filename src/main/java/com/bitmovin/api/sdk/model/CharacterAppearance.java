@@ -9,7 +9,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * CharacterAppearance
+ * Visible appearance of a character. Text fields use an open vocabulary; spelling, case and unknown-value wording can vary.
  */
 
 public class CharacterAppearance {
@@ -45,7 +45,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get summary
+   * Summary of the character&#39;s visible appearance.
    * @return summary
    */
   public String getSummary() {
@@ -53,9 +53,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set summary
+   * Summary of the character&#39;s visible appearance.
    *
    * @param summary
+   *        Summary of the character&#39;s visible appearance.
    */
   public void setSummary(String summary) {
     this.summary = summary;
@@ -63,7 +64,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get gender
+   * Apparent gender, described in free text.
    * @return gender
    */
   public String getGender() {
@@ -71,9 +72,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set gender
+   * Apparent gender, described in free text.
    *
    * @param gender
+   *        Apparent gender, described in free text.
    */
   public void setGender(String gender) {
     this.gender = gender;
@@ -100,7 +102,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get hairColor
+   * Hair color.
    * @return hairColor
    */
   public String getHairColor() {
@@ -108,9 +110,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set hairColor
+   * Hair color.
    *
    * @param hairColor
+   *        Hair color.
    */
   public void setHairColor(String hairColor) {
     this.hairColor = hairColor;
@@ -118,7 +121,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get hairStyle
+   * Hairstyle.
    * @return hairStyle
    */
   public String getHairStyle() {
@@ -126,9 +129,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set hairStyle
+   * Hairstyle.
    *
    * @param hairStyle
+   *        Hairstyle.
    */
   public void setHairStyle(String hairStyle) {
     this.hairStyle = hairStyle;
@@ -136,7 +140,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get hairFullness
+   * Hair fullness or coverage.
    * @return hairFullness
    */
   public String getHairFullness() {
@@ -144,9 +148,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set hairFullness
+   * Hair fullness or coverage.
    *
    * @param hairFullness
+   *        Hair fullness or coverage.
    */
   public void setHairFullness(String hairFullness) {
     this.hairFullness = hairFullness;
@@ -154,7 +159,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get facialHair
+   * Facial hair. Can be empty when no description is available.
    * @return facialHair
    */
   public String getFacialHair() {
@@ -162,9 +167,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set facialHair
+   * Facial hair. Can be empty when no description is available.
    *
    * @param facialHair
+   *        Facial hair. Can be empty when no description is available.
    */
   public void setFacialHair(String facialHair) {
     this.facialHair = facialHair;
@@ -172,7 +178,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get physicalBuild
+   * The character&#39;s physical build.
    * @return physicalBuild
    */
   public String getPhysicalBuild() {
@@ -180,9 +186,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set physicalBuild
+   * The character&#39;s physical build.
    *
    * @param physicalBuild
+   *        The character&#39;s physical build.
    */
   public void setPhysicalBuild(String physicalBuild) {
     this.physicalBuild = physicalBuild;
@@ -190,7 +197,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get distinguishingFeatures
+   * Distinctive visible features, such as glasses or markings.
    * @return distinguishingFeatures
    */
   public String getDistinguishingFeatures() {
@@ -198,9 +205,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set distinguishingFeatures
+   * Distinctive visible features, such as glasses or markings.
    *
    * @param distinguishingFeatures
+   *        Distinctive visible features, such as glasses or markings.
    */
   public void setDistinguishingFeatures(String distinguishingFeatures) {
     this.distinguishingFeatures = distinguishingFeatures;
@@ -208,7 +216,7 @@ public class CharacterAppearance {
 
 
   /**
-   * Get clothing
+   * The character&#39;s clothing.
    * @return clothing
    */
   public String getClothing() {
@@ -216,9 +224,10 @@ public class CharacterAppearance {
   }
 
   /**
-   * Set clothing
+   * The character&#39;s clothing.
    *
    * @param clothing
+   *        The character&#39;s clothing.
    */
   public void setClothing(String clothing) {
     this.clothing = clothing;

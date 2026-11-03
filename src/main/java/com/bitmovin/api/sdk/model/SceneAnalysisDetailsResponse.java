@@ -14,7 +14,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * SceneAnalysisDetailsResponse
+ * VOD analysis of an encoded video. Field availability depends on enabled features and the analysis version. The REST response includes only fields defined by this API; asset-description.json files in customer outputs can contain additional fields. Empty arrays are omitted. Some unavailable values are returned as null, as noted on individual fields. Empty or missing values alone do not establish whether a feature was assessed. In language-specific results, free-text fields are translated into the requested language unless otherwise noted.
  */
 
 public class SceneAnalysisDetailsResponse {
@@ -64,7 +64,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get scenes
+   * Scenes identified in the video. (required)
    * @return scenes
    */
   public List<Scene> getScenes() {
@@ -72,9 +72,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set scenes
+   * Scenes identified in the video. (required)
    *
    * @param scenes
+   *        Scenes identified in the video. (required)
    */
   public void setScenes(List<Scene> scenes) {
     this.scenes = scenes;
@@ -82,7 +83,7 @@ public class SceneAnalysisDetailsResponse {
 
 
   /**
-   * Get duration
+   * Duration of the analyzed video in seconds.
    * @return duration
    */
   public Double getDuration() {
@@ -90,9 +91,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set duration
+   * Duration of the analyzed video in seconds.
    *
    * @param duration
+   *        Duration of the analyzed video in seconds.
    */
   public void setDuration(Double duration) {
     this.duration = duration;
@@ -100,7 +102,7 @@ public class SceneAnalysisDetailsResponse {
 
 
   /**
-   * Get description
+   * AI-generated summary of the video as a whole. (required)
    * @return description
    */
   public String getDescription() {
@@ -108,9 +110,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set description
+   * AI-generated summary of the video as a whole. (required)
    *
    * @param description
+   *        AI-generated summary of the video as a whole. (required)
    */
   public void setDescription(String description) {
     this.description = description;
@@ -142,7 +145,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get keywords
+   * Free-text keywords describing the video as a whole. Preserve the returned spelling and case. (required)
    * @return keywords
    */
   public List<String> getKeywords() {
@@ -150,9 +153,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set keywords
+   * Free-text keywords describing the video as a whole. Preserve the returned spelling and case. (required)
    *
    * @param keywords
+   *        Free-text keywords describing the video as a whole. Preserve the returned spelling and case. (required)
    */
   public void setKeywords(List<String> keywords) {
     this.keywords = keywords;
@@ -165,7 +169,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get ratings
+   * AI-estimated content ratings for the indicated regions and rating systems. (required)
    * @return ratings
    */
   public List<Rating> getRatings() {
@@ -173,9 +177,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set ratings
+   * AI-estimated content ratings for the indicated regions and rating systems. (required)
    *
    * @param ratings
+   *        AI-estimated content ratings for the indicated regions and rating systems. (required)
    */
   public void setRatings(List<Rating> ratings) {
     this.ratings = ratings;
@@ -188,7 +193,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get sensitiveTopics
+   * Sensitive topics for the video as a whole, in free text. This list can differ from the combined scene-level topics. (required)
    * @return sensitiveTopics
    */
   public List<String> getSensitiveTopics() {
@@ -196,9 +201,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set sensitiveTopics
+   * Sensitive topics for the video as a whole, in free text. This list can differ from the combined scene-level topics. (required)
    *
    * @param sensitiveTopics
+   *        Sensitive topics for the video as a whole, in free text. This list can differ from the combined scene-level topics. (required)
    */
   public void setSensitiveTopics(List<String> sensitiveTopics) {
     this.sensitiveTopics = sensitiveTopics;
@@ -211,7 +217,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get iabSensitiveTopicTaxonomies
+   * Distinct IAB Content Taxonomy identifiers drawn from the scenes&#39; IAB sensitive-topic annotations. The list can be empty or unavailable even when individual scenes have topic annotations. (required)
    * @return iabSensitiveTopicTaxonomies
    */
   public List<String> getIabSensitiveTopicTaxonomies() {
@@ -219,9 +225,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set iabSensitiveTopicTaxonomies
+   * Distinct IAB Content Taxonomy identifiers drawn from the scenes&#39; IAB sensitive-topic annotations. The list can be empty or unavailable even when individual scenes have topic annotations. (required)
    *
    * @param iabSensitiveTopicTaxonomies
+   *        Distinct IAB Content Taxonomy identifiers drawn from the scenes&#39; IAB sensitive-topic annotations. The list can be empty or unavailable even when individual scenes have topic annotations. (required)
    */
   public void setIabSensitiveTopicTaxonomies(List<String> iabSensitiveTopicTaxonomies) {
     this.iabSensitiveTopicTaxonomies = iabSensitiveTopicTaxonomies;
@@ -234,7 +241,7 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Get inputLanguageCodes
+   * Language codes identified for spoken dialogue or narration in the source content. Theme-song vocals, lyrics, music and written text are excluded. The list can be empty when no codes were identified, including when the input has no audio stream. These codes do not indicate available translations.
    * @return inputLanguageCodes
    */
   public List<String> getInputLanguageCodes() {
@@ -242,9 +249,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set inputLanguageCodes
+   * Language codes identified for spoken dialogue or narration in the source content. Theme-song vocals, lyrics, music and written text are excluded. The list can be empty when no codes were identified, including when the input has no audio stream. These codes do not indicate available translations.
    *
    * @param inputLanguageCodes
+   *        Language codes identified for spoken dialogue or narration in the source content. Theme-song vocals, lyrics, music and written text are excluded. The list can be empty when no codes were identified, including when the input has no audio stream. These codes do not indicate available translations.
    */
   public void setInputLanguageCodes(List<String> inputLanguageCodes) {
     this.inputLanguageCodes = inputLanguageCodes;
@@ -252,7 +260,7 @@ public class SceneAnalysisDetailsResponse {
 
 
   /**
-   * Get credits
+   * Credits extracted from the video&#39;s on-screen text.
    * @return credits
    */
   public Credits getCredits() {
@@ -260,9 +268,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set credits
+   * Credits extracted from the video&#39;s on-screen text.
    *
    * @param credits
+   *        Credits extracted from the video&#39;s on-screen text.
    */
   public void setCredits(Credits credits) {
     this.credits = credits;
@@ -270,7 +279,7 @@ public class SceneAnalysisDetailsResponse {
 
 
   /**
-   * Get metadata
+   * Information about the analysis that generated this result. (required)
    * @return metadata
    */
   public Metadata getMetadata() {
@@ -278,9 +287,10 @@ public class SceneAnalysisDetailsResponse {
   }
 
   /**
-   * Set metadata
+   * Information about the analysis that generated this result. (required)
    *
    * @param metadata
+   *        Information about the analysis that generated this result. (required)
    */
   public void setMetadata(Metadata metadata) {
     this.metadata = metadata;

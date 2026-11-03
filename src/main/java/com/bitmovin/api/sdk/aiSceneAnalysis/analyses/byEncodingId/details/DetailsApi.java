@@ -44,7 +44,7 @@ public class DetailsApi {
     }
     /**
      * Get AI Scene Analysis details
-     * Returns detailed AI scene analysis for a given encoding.
+     * Returns the original VOD analysis details for an encoding. The descriptive text is generated in English. Use Get AI Scene Analysis languages to discover available language variants. 
      * @param encodingId The encoding ID (required)
      * @return SceneAnalysisDetailsResponse
      * @throws BitmovinException if fails to make API call

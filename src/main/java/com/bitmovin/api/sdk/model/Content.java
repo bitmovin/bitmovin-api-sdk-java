@@ -40,7 +40,7 @@ public class Content {
   }
 
   /**
-   * Get characters
+   * Selected people or characters described in this scene. An empty or omitted list can mean that no characters were identified or that character descriptions were unavailable. (required)
    * @return characters
    */
   public List<Character> getCharacters() {
@@ -48,9 +48,10 @@ public class Content {
   }
 
   /**
-   * Set characters
+   * Selected people or characters described in this scene. An empty or omitted list can mean that no characters were identified or that character descriptions were unavailable. (required)
    *
    * @param characters
+   *        Selected people or characters described in this scene. An empty or omitted list can mean that no characters were identified or that character descriptions were unavailable. (required)
    */
   public void setCharacters(List<Character> characters) {
     this.characters = characters;
@@ -63,7 +64,7 @@ public class Content {
   }
 
   /**
-   * Get objects
+   * Selected notable objects described in this scene; not an exhaustive object inventory. (required)
    * @return objects
    */
   public List<SceneObject> getObjects() {
@@ -71,9 +72,10 @@ public class Content {
   }
 
   /**
-   * Set objects
+   * Selected notable objects described in this scene; not an exhaustive object inventory. (required)
    *
    * @param objects
+   *        Selected notable objects described in this scene; not an exhaustive object inventory. (required)
    */
   public void setObjects(List<SceneObject> objects) {
     this.objects = objects;
@@ -86,7 +88,7 @@ public class Content {
   }
 
   /**
-   * Get settings
+   * Places and environmental conditions described in this scene. More than one setting can be reported. (required)
    * @return settings
    */
   public List<Setting> getSettings() {
@@ -94,9 +96,10 @@ public class Content {
   }
 
   /**
-   * Set settings
+   * Places and environmental conditions described in this scene. More than one setting can be reported. (required)
    *
    * @param settings
+   *        Places and environmental conditions described in this scene. More than one setting can be reported. (required)
    */
   public void setSettings(List<Setting> settings) {
     this.settings = settings;
@@ -104,7 +107,7 @@ public class Content {
 
 
   /**
-   * Get dynamics
+   * Narrative dynamics of this scene.
    * @return dynamics
    */
   public SceneDynamics getDynamics() {
@@ -112,9 +115,10 @@ public class Content {
   }
 
   /**
-   * Set dynamics
+   * Narrative dynamics of this scene.
    *
    * @param dynamics
+   *        Narrative dynamics of this scene.
    */
   public void setDynamics(SceneDynamics dynamics) {
     this.dynamics = dynamics;

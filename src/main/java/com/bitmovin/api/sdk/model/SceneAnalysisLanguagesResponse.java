@@ -10,7 +10,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * SceneAnalysisLanguagesResponse
+ * Available language variants of an analysis result.
  */
 
 public class SceneAnalysisLanguagesResponse {
@@ -25,7 +25,7 @@ public class SceneAnalysisLanguagesResponse {
   }
 
   /**
-   * Get outputLanguageCodes
+   * Language codes registered for available analysis details. The base English result can be included even when no translations were requested; this is not the list of detected input languages.
    * @return outputLanguageCodes
    */
   public List<String> getOutputLanguageCodes() {
@@ -33,9 +33,10 @@ public class SceneAnalysisLanguagesResponse {
   }
 
   /**
-   * Set outputLanguageCodes
+   * Language codes registered for available analysis details. The base English result can be included even when no translations were requested; this is not the list of detected input languages.
    *
    * @param outputLanguageCodes
+   *        Language codes registered for available analysis details. The base English result can be included even when no translations were requested; this is not the list of detected input languages.
    */
   public void setOutputLanguageCodes(List<String> outputLanguageCodes) {
     this.outputLanguageCodes = outputLanguageCodes;

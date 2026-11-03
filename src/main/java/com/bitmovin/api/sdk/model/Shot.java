@@ -12,7 +12,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * Represents a continuous camera shot within a scene, containing detailed visual analysis including subjects, timing, and descriptive metadata
+ * A detected shot associated with one scene. A shot can cross a scene boundary or lie entirely outside its associated scene. Use the shot&#39;s own timestamps to locate its content.
  */
 
 public class Shot {
@@ -76,7 +76,7 @@ public class Shot {
 
 
   /**
-   * A comprehensive textual description of the visual content, action, and context within this shot
+   * Description of the shot&#39;s visual content, action and context.
    * @return detailedDescription
    */
   public String getDetailedDescription() {
@@ -84,10 +84,10 @@ public class Shot {
   }
 
   /**
-   * A comprehensive textual description of the visual content, action, and context within this shot
+   * Description of the shot&#39;s visual content, action and context.
    *
    * @param detailedDescription
-   *        A comprehensive textual description of the visual content, action, and context within this shot
+   *        Description of the shot&#39;s visual content, action and context.
    */
   public void setDetailedDescription(String detailedDescription) {
     this.detailedDescription = detailedDescription;
@@ -100,7 +100,7 @@ public class Shot {
   }
 
   /**
-   * A list of relevant keywords and tags that describe the content, themes, or notable elements in this shot
+   * Keywords describing the shot&#39;s content, themes or notable elements.
    * @return keywords
    */
   public List<String> getKeywords() {
@@ -108,10 +108,10 @@ public class Shot {
   }
 
   /**
-   * A list of relevant keywords and tags that describe the content, themes, or notable elements in this shot
+   * Keywords describing the shot&#39;s content, themes or notable elements.
    *
    * @param keywords
-   *        A list of relevant keywords and tags that describe the content, themes, or notable elements in this shot
+   *        Keywords describing the shot&#39;s content, themes or notable elements.
    */
   public void setKeywords(List<String> keywords) {
     this.keywords = keywords;
@@ -124,7 +124,7 @@ public class Shot {
   }
 
   /**
-   * A collection of the primary subjects or objects detected and tracked within this shot, including their positions and characteristics
+   * Selected subjects or objects identified in this shot.
    * @return mainSubjects
    */
   public List<MainSubject> getMainSubjects() {
@@ -132,10 +132,10 @@ public class Shot {
   }
 
   /**
-   * A collection of the primary subjects or objects detected and tracked within this shot, including their positions and characteristics
+   * Selected subjects or objects identified in this shot.
    *
    * @param mainSubjects
-   *        A collection of the primary subjects or objects detected and tracked within this shot, including their positions and characteristics
+   *        Selected subjects or objects identified in this shot.
    */
   public void setMainSubjects(List<MainSubject> mainSubjects) {
     this.mainSubjects = mainSubjects;
@@ -143,7 +143,7 @@ public class Shot {
 
 
   /**
-   * Content advisory detection results for this shot, such as tobacco or vaping imagery
+   * Content advisory results for this shot, or null when no assessment is available. Availability depends on whether advisory analysis was enabled and supported by the analysis version.
    * @return shotAdvisories
    */
   public ShotAdvisories getShotAdvisories() {
@@ -151,10 +151,10 @@ public class Shot {
   }
 
   /**
-   * Content advisory detection results for this shot, such as tobacco or vaping imagery
+   * Content advisory results for this shot, or null when no assessment is available. Availability depends on whether advisory analysis was enabled and supported by the analysis version.
    *
    * @param shotAdvisories
-   *        Content advisory detection results for this shot, such as tobacco or vaping imagery
+   *        Content advisory results for this shot, or null when no assessment is available. Availability depends on whether advisory analysis was enabled and supported by the analysis version.
    */
   public void setShotAdvisories(ShotAdvisories shotAdvisories) {
     this.shotAdvisories = shotAdvisories;

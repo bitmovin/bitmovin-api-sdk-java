@@ -63,7 +63,7 @@ public class Scene {
 
 
   /**
-   * Get title
+   * Short AI-generated title describing the scene.
    * @return title
    */
   public String getTitle() {
@@ -71,9 +71,10 @@ public class Scene {
   }
 
   /**
-   * Set title
+   * Short AI-generated title describing the scene.
    *
    * @param title
+   *        Short AI-generated title describing the scene.
    */
   public void setTitle(String title) {
     this.title = title;
@@ -81,7 +82,7 @@ public class Scene {
 
 
   /**
-   * Get startInSeconds
+   * Start time of the scene in seconds from the beginning of the video.
    * @return startInSeconds
    */
   public Double getStartInSeconds() {
@@ -89,9 +90,10 @@ public class Scene {
   }
 
   /**
-   * Set startInSeconds
+   * Start time of the scene in seconds from the beginning of the video.
    *
    * @param startInSeconds
+   *        Start time of the scene in seconds from the beginning of the video.
    */
   public void setStartInSeconds(Double startInSeconds) {
     this.startInSeconds = startInSeconds;
@@ -99,7 +101,7 @@ public class Scene {
 
 
   /**
-   * Get endInSeconds
+   * End time of the scene in seconds from the beginning of the video.
    * @return endInSeconds
    */
   public Double getEndInSeconds() {
@@ -107,9 +109,10 @@ public class Scene {
   }
 
   /**
-   * Set endInSeconds
+   * End time of the scene in seconds from the beginning of the video.
    *
    * @param endInSeconds
+   *        End time of the scene in seconds from the beginning of the video.
    */
   public void setEndInSeconds(Double endInSeconds) {
     this.endInSeconds = endInSeconds;
@@ -117,7 +120,7 @@ public class Scene {
 
 
   /**
-   * Get id
+   * Identifier assigned to this scene within the analysis result.
    * @return id
    */
   public String getId() {
@@ -125,9 +128,10 @@ public class Scene {
   }
 
   /**
-   * Set id
+   * Identifier assigned to this scene within the analysis result.
    *
    * @param id
+   *        Identifier assigned to this scene within the analysis result.
    */
   public void setId(String id) {
     this.id = id;
@@ -135,7 +139,7 @@ public class Scene {
 
 
   /**
-   * Get content
+   * Structured description of this scene.
    * @return content
    */
   public Content getContent() {
@@ -143,9 +147,10 @@ public class Scene {
   }
 
   /**
-   * Set content
+   * Structured description of this scene.
    *
    * @param content
+   *        Structured description of this scene.
    */
   public void setContent(Content content) {
     this.content = content;
@@ -153,7 +158,7 @@ public class Scene {
 
 
   /**
-   * Get summary
+   * Concise summary of the scene.
    * @return summary
    */
   public String getSummary() {
@@ -161,9 +166,10 @@ public class Scene {
   }
 
   /**
-   * Set summary
+   * Concise summary of the scene.
    *
    * @param summary
+   *        Concise summary of the scene.
    */
   public void setSummary(String summary) {
     this.summary = summary;
@@ -171,7 +177,7 @@ public class Scene {
 
 
   /**
-   * Get verboseSummary
+   * Detailed description of the scene, providing more context than summary.
    * @return verboseSummary
    */
   public String getVerboseSummary() {
@@ -179,9 +185,10 @@ public class Scene {
   }
 
   /**
-   * Set verboseSummary
+   * Detailed description of the scene, providing more context than summary.
    *
    * @param verboseSummary
+   *        Detailed description of the scene, providing more context than summary.
    */
   public void setVerboseSummary(String verboseSummary) {
     this.verboseSummary = verboseSummary;
@@ -194,7 +201,7 @@ public class Scene {
   }
 
   /**
-   * Get sensitiveTopics
+   * Sensitive topics identified in this scene, expressed as free text rather than taxonomy identifiers. (required)
    * @return sensitiveTopics
    */
   public List<String> getSensitiveTopics() {
@@ -202,9 +209,10 @@ public class Scene {
   }
 
   /**
-   * Set sensitiveTopics
+   * Sensitive topics identified in this scene, expressed as free text rather than taxonomy identifiers. (required)
    *
    * @param sensitiveTopics
+   *        Sensitive topics identified in this scene, expressed as free text rather than taxonomy identifiers. (required)
    */
   public void setSensitiveTopics(List<String> sensitiveTopics) {
     this.sensitiveTopics = sensitiveTopics;
@@ -217,7 +225,7 @@ public class Scene {
   }
 
   /**
-   * Get keywords
+   * Free-text keywords describing this scene. Preserve the returned spelling and case. (required)
    * @return keywords
    */
   public List<String> getKeywords() {
@@ -225,9 +233,10 @@ public class Scene {
   }
 
   /**
-   * Set keywords
+   * Free-text keywords describing this scene. Preserve the returned spelling and case. (required)
    *
    * @param keywords
+   *        Free-text keywords describing this scene. Preserve the returned spelling and case. (required)
    */
   public void setKeywords(List<String> keywords) {
     this.keywords = keywords;
@@ -235,7 +244,7 @@ public class Scene {
 
 
   /**
-   * Get iab
+   * IAB classification of this scene.
    * @return iab
    */
   public IABTaxonomy getIab() {
@@ -243,9 +252,10 @@ public class Scene {
   }
 
   /**
-   * Set iab
+   * IAB classification of this scene.
    *
    * @param iab
+   *        IAB classification of this scene.
    */
   public void setIab(IABTaxonomy iab) {
     this.iab = iab;
@@ -277,7 +287,7 @@ public class Scene {
   }
 
   /**
-   * A detailed breakdown of individual camera shots within this scene, providing granular analysis of visual content and subjects
+   * Camera shots with available analysis associated with this scene. The list can be empty or omitted and need not include every shot.
    * @return shots
    */
   public List<Shot> getShots() {
@@ -285,10 +295,10 @@ public class Scene {
   }
 
   /**
-   * A detailed breakdown of individual camera shots within this scene, providing granular analysis of visual content and subjects
+   * Camera shots with available analysis associated with this scene. The list can be empty or omitted and need not include every shot.
    *
    * @param shots
-   *        A detailed breakdown of individual camera shots within this scene, providing granular analysis of visual content and subjects
+   *        Camera shots with available analysis associated with this scene. The list can be empty or omitted and need not include every shot.
    */
   public void setShots(List<Shot> shots) {
     this.shots = shots;
@@ -296,7 +306,7 @@ public class Scene {
 
 
   /**
-   * Get adOpportunityInformation
+   * Suitability assessment for an ad break at the end of this scene. This does not confirm that an ad was placed.
    * @return adOpportunityInformation
    */
   public AdOpportunity getAdOpportunityInformation() {
@@ -304,9 +314,10 @@ public class Scene {
   }
 
   /**
-   * Set adOpportunityInformation
+   * Suitability assessment for an ad break at the end of this scene. This does not confirm that an ad was placed.
    *
    * @param adOpportunityInformation
+   *        Suitability assessment for an ad break at the end of this scene. This does not confirm that an ad was placed.
    */
   public void setAdOpportunityInformation(AdOpportunity adOpportunityInformation) {
     this.adOpportunityInformation = adOpportunityInformation;

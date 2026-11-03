@@ -12,7 +12,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * SceneAnalysisAdPlacementMetadataResponse
+ * Ad placement results for an encoding.
  */
 
 public class SceneAnalysisAdPlacementMetadataResponse {
@@ -30,7 +30,7 @@ public class SceneAnalysisAdPlacementMetadataResponse {
   }
 
   /**
-   * Get placedAds
+   * Ad breaks selected for this encoding. Empty or omitted when none were selected.
    * @return placedAds
    */
   public List<AdPosition> getPlacedAds() {
@@ -38,9 +38,10 @@ public class SceneAnalysisAdPlacementMetadataResponse {
   }
 
   /**
-   * Set placedAds
+   * Ad breaks selected for this encoding. Empty or omitted when none were selected.
    *
    * @param placedAds
+   *        Ad breaks selected for this encoding. Empty or omitted when none were selected.
    */
   public void setPlacedAds(List<AdPosition> placedAds) {
     this.placedAds = placedAds;
@@ -48,7 +49,7 @@ public class SceneAnalysisAdPlacementMetadataResponse {
 
 
   /**
-   * Get automaticAdPlacement
+   * Placement settings for this encoding. The schedule includes only entries that produced an ad break, with their requested positions.
    * @return automaticAdPlacement
    */
   public AiSceneAnalysisAutomaticAdPlacement getAutomaticAdPlacement() {
@@ -56,9 +57,10 @@ public class SceneAnalysisAdPlacementMetadataResponse {
   }
 
   /**
-   * Set automaticAdPlacement
+   * Placement settings for this encoding. The schedule includes only entries that produced an ad break, with their requested positions.
    *
    * @param automaticAdPlacement
+   *        Placement settings for this encoding. The schedule includes only entries that produced an ad break, with their requested positions.
    */
   public void setAutomaticAdPlacement(AiSceneAnalysisAutomaticAdPlacement automaticAdPlacement) {
     this.automaticAdPlacement = automaticAdPlacement;

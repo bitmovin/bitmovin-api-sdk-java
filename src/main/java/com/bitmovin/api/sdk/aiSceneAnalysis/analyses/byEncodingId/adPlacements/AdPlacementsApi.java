@@ -41,7 +41,7 @@ public class AdPlacementsApi {
     }
     /**
      * Get AI Scene Analysis ad placements
-     * Returns ad placements from AI scene analysis for a given encoding.
+     * Returns selected ad breaks for an encoding. 
      * @param encodingId The encoding ID (required)
      * @return SceneAnalysisAdPlacementMetadataResponse
      * @throws BitmovinException if fails to make API call

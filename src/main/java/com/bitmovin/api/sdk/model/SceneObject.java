@@ -20,7 +20,7 @@ public class SceneObject {
 
 
   /**
-   * Get description
+   * Free-text description of the object in this scene.
    * @return description
    */
   public String getDescription() {
@@ -28,9 +28,10 @@ public class SceneObject {
   }
 
   /**
-   * Set description
+   * Free-text description of the object in this scene.
    *
    * @param description
+   *        Free-text description of the object in this scene.
    */
   public void setDescription(String description) {
     this.description = description;
@@ -38,7 +39,7 @@ public class SceneObject {
 
 
   /**
-   * Get category
+   * Kind of object in free text rather than a fixed category list.
    * @return category
    */
   public String getCategory() {
@@ -46,9 +47,10 @@ public class SceneObject {
   }
 
   /**
-   * Set category
+   * Kind of object in free text rather than a fixed category list.
    *
    * @param category
+   *        Kind of object in free text rather than a fixed category list.
    */
   public void setCategory(String category) {
     this.category = category;

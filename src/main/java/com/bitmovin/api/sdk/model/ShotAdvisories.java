@@ -12,7 +12,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * The result of content advisory detection for a shot, covering both what was detected and whether the shot was assessed at all
+ * Advisory assessment for a shot.
  */
 
 public class ShotAdvisories {
@@ -25,7 +25,7 @@ public class ShotAdvisories {
 
 
   /**
-   * Whether and how the shot was assessed for content advisories (required)
+   * Outcome of the advisory assessment for this shot. (required)
    * @return status
    */
   public AdvisoryAnalysisStatus getStatus() {
@@ -33,10 +33,10 @@ public class ShotAdvisories {
   }
 
   /**
-   * Whether and how the shot was assessed for content advisories (required)
+   * Outcome of the advisory assessment for this shot. (required)
    *
    * @param status
-   *        Whether and how the shot was assessed for content advisories (required)
+   *        Outcome of the advisory assessment for this shot. (required)
    */
   public void setStatus(AdvisoryAnalysisStatus status) {
     this.status = status;
@@ -49,7 +49,7 @@ public class ShotAdvisories {
   }
 
   /**
-   * The advisory-relevant imagery detected in this shot. Empty when the shot was assessed and nothing was found, or when it was not assessed at all (required)
+   * Advisories reported for this shot. Consult status before interpreting an empty or omitted list. (required)
    * @return advisories
    */
   public List<ContentAdvisory> getAdvisories() {
@@ -57,10 +57,10 @@ public class ShotAdvisories {
   }
 
   /**
-   * The advisory-relevant imagery detected in this shot. Empty when the shot was assessed and nothing was found, or when it was not assessed at all (required)
+   * Advisories reported for this shot. Consult status before interpreting an empty or omitted list. (required)
    *
    * @param advisories
-   *        The advisory-relevant imagery detected in this shot. Empty when the shot was assessed and nothing was found, or when it was not assessed at all (required)
+   *        Advisories reported for this shot. Consult status before interpreting an empty or omitted list. (required)
    */
   public void setAdvisories(List<ContentAdvisory> advisories) {
     this.advisories = advisories;

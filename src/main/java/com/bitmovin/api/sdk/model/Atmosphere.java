@@ -23,7 +23,7 @@ public class Atmosphere {
 
 
   /**
-   * Get mood
+   * Mood or tone of the setting, in free text.
    * @return mood
    */
   public String getMood() {
@@ -31,9 +31,10 @@ public class Atmosphere {
   }
 
   /**
-   * Set mood
+   * Mood or tone of the setting, in free text.
    *
    * @param mood
+   *        Mood or tone of the setting, in free text.
    */
   public void setMood(String mood) {
     this.mood = mood;
@@ -41,7 +42,7 @@ public class Atmosphere {
 
 
   /**
-   * Get lighting
+   * Description of the lighting in free text.
    * @return lighting
    */
   public String getLighting() {
@@ -49,9 +50,10 @@ public class Atmosphere {
   }
 
   /**
-   * Set lighting
+   * Description of the lighting in free text.
    *
    * @param lighting
+   *        Description of the lighting in free text.
    */
   public void setLighting(String lighting) {
     this.lighting = lighting;
@@ -59,7 +61,7 @@ public class Atmosphere {
 
 
   /**
-   * Get weather
+   * Weather or indoor conditions described by the analysis, in free text.
    * @return weather
    */
   public String getWeather() {
@@ -67,9 +69,10 @@ public class Atmosphere {
   }
 
   /**
-   * Set weather
+   * Weather or indoor conditions described by the analysis, in free text.
    *
    * @param weather
+   *        Weather or indoor conditions described by the analysis, in free text.
    */
   public void setWeather(String weather) {
     this.weather = weather;

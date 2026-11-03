@@ -27,7 +27,7 @@ public class Character {
 
 
   /**
-   * Get characterAppearance
+   * Description of the character&#39;s visible appearance.
    * @return characterAppearance
    */
   public CharacterAppearance getCharacterAppearance() {
@@ -35,9 +35,10 @@ public class Character {
   }
 
   /**
-   * Set characterAppearance
+   * Description of the character&#39;s visible appearance.
    *
    * @param characterAppearance
+   *        Description of the character&#39;s visible appearance.
    */
   public void setCharacterAppearance(CharacterAppearance characterAppearance) {
     this.characterAppearance = characterAppearance;
@@ -45,7 +46,7 @@ public class Character {
 
 
   /**
-   * Get name
+   * Name assigned to the character when identified. Can be null or an empty string, even when a summary names the person.
    * @return name
    */
   public String getName() {
@@ -53,9 +54,10 @@ public class Character {
   }
 
   /**
-   * Set name
+   * Name assigned to the character when identified. Can be null or an empty string, even when a summary names the person.
    *
    * @param name
+   *        Name assigned to the character when identified. Can be null or an empty string, even when a summary names the person.
    */
   public void setName(String name) {
     this.name = name;
@@ -63,7 +65,7 @@ public class Character {
 
 
   /**
-   * Get playedBy
+   * Name of the performer credited for the resolved character role when uniquely matched. Can be null or an empty string when identity or the role-to-performer match is unresolved. Retains its original value in language-specific results.
    * @return playedBy
    */
   public String getPlayedBy() {
@@ -71,9 +73,10 @@ public class Character {
   }
 
   /**
-   * Set playedBy
+   * Name of the performer credited for the resolved character role when uniquely matched. Can be null or an empty string when identity or the role-to-performer match is unresolved. Retains its original value in language-specific results.
    *
    * @param playedBy
+   *        Name of the performer credited for the resolved character role when uniquely matched. Can be null or an empty string when identity or the role-to-performer match is unresolved. Retains its original value in language-specific results.
    */
   public void setPlayedBy(String playedBy) {
     this.playedBy = playedBy;
@@ -81,7 +84,7 @@ public class Character {
 
 
   /**
-   * Get description
+   * Free-text description of the character and their role or actions in this scene.
    * @return description
    */
   public String getDescription() {
@@ -89,9 +92,10 @@ public class Character {
   }
 
   /**
-   * Set description
+   * Free-text description of the character and their role or actions in this scene.
    *
    * @param description
+   *        Free-text description of the character and their role or actions in this scene.
    */
   public void setDescription(String description) {
     this.description = description;

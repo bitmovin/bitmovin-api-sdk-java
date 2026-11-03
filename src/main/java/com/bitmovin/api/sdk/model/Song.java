@@ -8,7 +8,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * Song
+ * A song identified in the video credits. Retains its original values in language-specific results.
  */
 
 public class Song {
@@ -20,7 +20,7 @@ public class Song {
 
 
   /**
-   * Get name
+   * Song title extracted from the credit text.
    * @return name
    */
   public String getName() {
@@ -28,9 +28,10 @@ public class Song {
   }
 
   /**
-   * Set name
+   * Song title extracted from the credit text.
    *
    * @param name
+   *        Song title extracted from the credit text.
    */
   public void setName(String name) {
     this.name = name;
@@ -38,7 +39,7 @@ public class Song {
 
 
   /**
-   * Get artist
+   * Artist associated with the song in the credit text.
    * @return artist
    */
   public String getArtist() {
@@ -46,9 +47,10 @@ public class Song {
   }
 
   /**
-   * Set artist
+   * Artist associated with the song in the credit text.
    *
    * @param artist
+   *        Artist associated with the song in the credit text.
    */
   public void setArtist(String artist) {
     this.artist = artist;

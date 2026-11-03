@@ -58,7 +58,7 @@ public enum SceneType {
   MAIN_CONTENT("MAIN_CONTENT"),
   
   /**
-   * Fallback when AI confidence is below minimum threshold
+   * No scene type was determined, including when classification was unavailable or unsuccessful.
    */
   UNKNOWN("UNKNOWN");
 

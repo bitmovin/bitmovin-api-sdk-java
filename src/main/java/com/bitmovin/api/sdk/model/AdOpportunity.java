@@ -20,7 +20,7 @@ public class AdOpportunity {
 
 
   /**
-   * The reason why the scene was rated with a certain score
+   * Explanation of the scene boundary&#39;s suitability for an ad break, including low or zero suitability.
    * @return reason
    */
   public String getReason() {
@@ -28,10 +28,10 @@ public class AdOpportunity {
   }
 
   /**
-   * The reason why the scene was rated with a certain score
+   * Explanation of the scene boundary&#39;s suitability for an ad break, including low or zero suitability.
    *
    * @param reason
-   *        The reason why the scene was rated with a certain score
+   *        Explanation of the scene boundary&#39;s suitability for an ad break, including low or zero suitability.
    */
   public void setReason(String reason) {
     this.reason = reason;
@@ -39,7 +39,7 @@ public class AdOpportunity {
 
 
   /**
-   * Score from 0.0 to 1.0 rating the ad placement suitability at the end of a scene based on content analysis
+   * Suitability of placing an ad break at the end of the scene. Higher scores indicate greater suitability. A score of 0.5 can also mean that no assessment is available.
    * minimum: 0
    * maximum: 1
    * @return score
@@ -49,12 +49,12 @@ public class AdOpportunity {
   }
 
   /**
-   * Score from 0.0 to 1.0 rating the ad placement suitability at the end of a scene based on content analysis
+   * Suitability of placing an ad break at the end of the scene. Higher scores indicate greater suitability. A score of 0.5 can also mean that no assessment is available.
    * minimum: 0
    * maximum: 1
    *
    * @param score
-   *        Score from 0.0 to 1.0 rating the ad placement suitability at the end of a scene based on content analysis
+   *        Suitability of placing an ad break at the end of the scene. Higher scores indicate greater suitability. A score of 0.5 can also mean that no assessment is available.
    *        minimum: 0
    *        maximum: 1
    */

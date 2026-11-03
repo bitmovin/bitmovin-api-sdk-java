@@ -48,7 +48,7 @@ public class AiSceneAnalysisAssetDescription {
   }
 
   /**
-   * Get outputs
+   * Output destinations in which the generated asset-description JSON files are stored.
    * @return outputs
    */
   public List<EncodingOutput> getOutputs() {
@@ -56,9 +56,10 @@ public class AiSceneAnalysisAssetDescription {
   }
 
   /**
-   * Set outputs
+   * Output destinations in which the generated asset-description JSON files are stored.
    *
    * @param outputs
+   *        Output destinations in which the generated asset-description JSON files are stored.
    */
   public void setOutputs(List<EncodingOutput> outputs) {
     this.outputs = outputs;

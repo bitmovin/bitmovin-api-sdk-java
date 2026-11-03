@@ -20,7 +20,7 @@ public class AdPosition {
 
 
   /**
-   * Get position
+   * Selected ad break position in seconds from the beginning of the video.
    * @return position
    */
   public Double getPosition() {
@@ -28,9 +28,10 @@ public class AdPosition {
   }
 
   /**
-   * Set position
+   * Selected ad break position in seconds from the beginning of the video.
    *
    * @param position
+   *        Selected ad break position in seconds from the beginning of the video.
    */
   public void setPosition(Double position) {
     this.position = position;
@@ -38,7 +39,7 @@ public class AdPosition {
 
 
   /**
-   * Get duration
+   * Ad duration in seconds requested for this placement. Not set for breaks added at all scene boundaries, when the schedule entry has no duration, or when the encoder does not support ad durations.
    * @return duration
    */
   public Double getDuration() {
@@ -46,9 +47,10 @@ public class AdPosition {
   }
 
   /**
-   * Set duration
+   * Ad duration in seconds requested for this placement. Not set for breaks added at all scene boundaries, when the schedule entry has no duration, or when the encoder does not support ad durations.
    *
    * @param duration
+   *        Ad duration in seconds requested for this placement. Not set for breaks added at all scene boundaries, when the schedule entry has no duration, or when the encoder does not support ad durations.
    */
   public void setDuration(Double duration) {
     this.duration = duration;

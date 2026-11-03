@@ -34,7 +34,7 @@ public class IABTaxonomy {
 
 
   /**
-   * Get contentVersion
+   * Version of the IAB Content Taxonomy used for contentTaxonomies and sensitiveTopicTaxonomies.
    * @return contentVersion
    */
   public String getContentVersion() {
@@ -42,9 +42,10 @@ public class IABTaxonomy {
   }
 
   /**
-   * Set contentVersion
+   * Version of the IAB Content Taxonomy used for contentTaxonomies and sensitiveTopicTaxonomies.
    *
    * @param contentVersion
+   *        Version of the IAB Content Taxonomy used for contentTaxonomies and sensitiveTopicTaxonomies.
    */
   public void setContentVersion(String contentVersion) {
     this.contentVersion = contentVersion;
@@ -52,7 +53,7 @@ public class IABTaxonomy {
 
 
   /**
-   * Get adProductVersion
+   * Version of the IAB Ad Product Taxonomy used for adOpportunityTaxonomies.
    * @return adProductVersion
    */
   public String getAdProductVersion() {
@@ -60,9 +61,10 @@ public class IABTaxonomy {
   }
 
   /**
-   * Set adProductVersion
+   * Version of the IAB Ad Product Taxonomy used for adOpportunityTaxonomies.
    *
    * @param adProductVersion
+   *        Version of the IAB Ad Product Taxonomy used for adOpportunityTaxonomies.
    */
   public void setAdProductVersion(String adProductVersion) {
     this.adProductVersion = adProductVersion;
@@ -75,7 +77,7 @@ public class IABTaxonomy {
   }
 
   /**
-   * Get contentTaxonomies
+   * IAB Content Taxonomy identifiers describing the scene&#39;s subject matter. Values are identifiers, not category names. (required)
    * @return contentTaxonomies
    */
   public List<String> getContentTaxonomies() {
@@ -83,9 +85,10 @@ public class IABTaxonomy {
   }
 
   /**
-   * Set contentTaxonomies
+   * IAB Content Taxonomy identifiers describing the scene&#39;s subject matter. Values are identifiers, not category names. (required)
    *
    * @param contentTaxonomies
+   *        IAB Content Taxonomy identifiers describing the scene&#39;s subject matter. Values are identifiers, not category names. (required)
    */
   public void setContentTaxonomies(List<String> contentTaxonomies) {
     this.contentTaxonomies = contentTaxonomies;
@@ -98,7 +101,7 @@ public class IABTaxonomy {
   }
 
   /**
-   * Get adOpportunityTaxonomies
+   * IAB Ad Product Taxonomy identifiers describing advertising categories relevant to this scene. Values are identifiers, not category names. (required)
    * @return adOpportunityTaxonomies
    */
   public List<String> getAdOpportunityTaxonomies() {
@@ -106,9 +109,10 @@ public class IABTaxonomy {
   }
 
   /**
-   * Set adOpportunityTaxonomies
+   * IAB Ad Product Taxonomy identifiers describing advertising categories relevant to this scene. Values are identifiers, not category names. (required)
    *
    * @param adOpportunityTaxonomies
+   *        IAB Ad Product Taxonomy identifiers describing advertising categories relevant to this scene. Values are identifiers, not category names. (required)
    */
   public void setAdOpportunityTaxonomies(List<String> adOpportunityTaxonomies) {
     this.adOpportunityTaxonomies = adOpportunityTaxonomies;
@@ -121,7 +125,7 @@ public class IABTaxonomy {
   }
 
   /**
-   * Get sensitiveTopicTaxonomies
+   * IAB Content Taxonomy identifiers for sensitive topics associated with this scene. Values are identifiers, not category names. (required)
    * @return sensitiveTopicTaxonomies
    */
   public List<String> getSensitiveTopicTaxonomies() {
@@ -129,9 +133,10 @@ public class IABTaxonomy {
   }
 
   /**
-   * Set sensitiveTopicTaxonomies
+   * IAB Content Taxonomy identifiers for sensitive topics associated with this scene. Values are identifiers, not category names. (required)
    *
    * @param sensitiveTopicTaxonomies
+   *        IAB Content Taxonomy identifiers for sensitive topics associated with this scene. Values are identifiers, not category names. (required)
    */
   public void setSensitiveTopicTaxonomies(List<String> sensitiveTopicTaxonomies) {
     this.sensitiveTopicTaxonomies = sensitiveTopicTaxonomies;

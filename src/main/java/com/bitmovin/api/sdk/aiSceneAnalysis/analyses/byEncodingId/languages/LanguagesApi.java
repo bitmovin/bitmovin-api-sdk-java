@@ -41,7 +41,7 @@ public class LanguagesApi {
     }
     /**
      * Get AI Scene Analysis languages
-     * Returns list of languages from AI scene analysis for a given encoding.
+     * Returns language codes registered for available VOD analysis details for an encoding. Use a returned code to fetch the corresponding language variant of the details. 
      * @param encodingId The encoding ID (required)
      * @return SceneAnalysisLanguagesResponse
      * @throws BitmovinException if fails to make API call

@@ -8,7 +8,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * Rating
+ * An estimated content rating. Retains its original values in language-specific results.
  */
 
 public class Rating {
@@ -23,7 +23,7 @@ public class Rating {
 
 
   /**
-   * Get region
+   * Region to which this estimated rating applies, such as US, UK or EU.
    * @return region
    */
   public String getRegion() {
@@ -31,9 +31,10 @@ public class Rating {
   }
 
   /**
-   * Set region
+   * Region to which this estimated rating applies, such as US, UK or EU.
    *
    * @param region
+   *        Region to which this estimated rating applies, such as US, UK or EU.
    */
   public void setRegion(String region) {
     this.region = region;
@@ -41,7 +42,7 @@ public class Rating {
 
 
   /**
-   * Get system
+   * Name of the movie or television rating system used for this estimate.
    * @return system
    */
   public String getSystem() {
@@ -49,9 +50,10 @@ public class Rating {
   }
 
   /**
-   * Set system
+   * Name of the movie or television rating system used for this estimate.
    *
    * @param system
+   *        Name of the movie or television rating system used for this estimate.
    */
   public void setSystem(String system) {
     this.system = system;
@@ -59,7 +61,7 @@ public class Rating {
 
 
   /**
-   * Get rating
+   * AI-estimated rating label within the indicated system. Can be empty when no estimate is available.
    * @return rating
    */
   public String getRating() {
@@ -67,9 +69,10 @@ public class Rating {
   }
 
   /**
-   * Set rating
+   * AI-estimated rating label within the indicated system. Can be empty when no estimate is available.
    *
    * @param rating
+   *        AI-estimated rating label within the indicated system. Can be empty when no estimate is available.
    */
   public void setRating(String rating) {
     this.rating = rating;

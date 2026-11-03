@@ -8,7 +8,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * Metadata
+ * Analysis metadata. Retains its original values in language-specific results.
  */
 
 public class Metadata {
@@ -20,7 +20,7 @@ public class Metadata {
 
 
   /**
-   * Get version
+   * Version of the analysis software used to generate this result.
    * @return version
    */
   public String getVersion() {
@@ -28,9 +28,10 @@ public class Metadata {
   }
 
   /**
-   * Set version
+   * Version of the analysis software used to generate this result.
    *
    * @param version
+   *        Version of the analysis software used to generate this result.
    */
   public void setVersion(String version) {
     this.version = version;
@@ -38,7 +39,7 @@ public class Metadata {
 
 
   /**
-   * Get disclaimer
+   * Attribution or disclaimer attached to the generated analysis.
    * @return disclaimer
    */
   public String getDisclaimer() {
@@ -46,9 +47,10 @@ public class Metadata {
   }
 
   /**
-   * Set disclaimer
+   * Attribution or disclaimer attached to the generated analysis.
    *
    * @param disclaimer
+   *        Attribution or disclaimer attached to the generated analysis.
    */
   public void setDisclaimer(String disclaimer) {
     this.disclaimer = disclaimer;

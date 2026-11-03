@@ -20,7 +20,7 @@ public class Location {
 
 
   /**
-   * Get name
+   * Short descriptive name of the place, which need not identify a real geographic location.
    * @return name
    */
   public String getName() {
@@ -28,9 +28,10 @@ public class Location {
   }
 
   /**
-   * Set name
+   * Short descriptive name of the place, which need not identify a real geographic location.
    *
    * @param name
+   *        Short descriptive name of the place, which need not identify a real geographic location.
    */
   public void setName(String name) {
     this.name = name;
@@ -38,7 +39,7 @@ public class Location {
 
 
   /**
-   * Get description
+   * Free-text description of the place.
    * @return description
    */
   public String getDescription() {
@@ -46,9 +47,10 @@ public class Location {
   }
 
   /**
-   * Set description
+   * Free-text description of the place.
    *
    * @param description
+   *        Free-text description of the place.
    */
   public void setDescription(String description) {
     this.description = description;

@@ -41,9 +41,9 @@ public class LanguageApi {
     }
     /**
      * Get AI Scene Analysis details in a specific language
-     * Returns detailed translated AI scene analysis for a given encoding.
+     * Returns the stored VOD analysis details in the requested language. Use Get AI Scene Analysis languages to discover available language codes. Requesting a translation does not guarantee that a result is available in that language. 
      * @param encodingId The encoding ID (required)
-     * @param languageCode The language code (required)
+     * @param languageCode Language code of an available result returned by Get AI Scene Analysis languages (required)
      * @return SceneAnalysisDetailsResponse
      * @throws BitmovinException if fails to make API call
      */

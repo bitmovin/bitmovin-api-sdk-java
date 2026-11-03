@@ -24,7 +24,7 @@ public class Person {
 
 
   /**
-   * Get name
+   * Name of the credited person extracted from the credit text.
    * @return name
    */
   public String getName() {
@@ -32,9 +32,10 @@ public class Person {
   }
 
   /**
-   * Set name
+   * Name of the credited person extracted from the credit text.
    *
    * @param name
+   *        Name of the credited person extracted from the credit text.
    */
   public void setName(String name) {
     this.name = name;
@@ -42,7 +43,7 @@ public class Person {
 
 
   /**
-   * Get role
+   * Credited role, or the portrayed character for acting credits when available.
    * @return role
    */
   public String getRole() {
@@ -50,9 +51,10 @@ public class Person {
   }
 
   /**
-   * Set role
+   * Credited role, or the portrayed character for acting credits when available.
    *
    * @param role
+   *        Credited role, or the portrayed character for acting credits when available.
    */
   public void setRole(String role) {
     this.role = role;
