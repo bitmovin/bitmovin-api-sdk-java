@@ -24,7 +24,7 @@ public class AiSceneAnalysisAssetDescription {
 
 
   /**
-   * Name of the output json file
+   * Name of the output JSON file. The [asset-description JSON Schema](https://storage.googleapis.com/ai-scene-analysis-demo-content/schemas/asset-description.schema.json) describes the structure of newly written original and translated files.
    * @return filename
    */
   public String getFilename() {
@@ -32,10 +32,10 @@ public class AiSceneAnalysisAssetDescription {
   }
 
   /**
-   * Name of the output json file
+   * Name of the output JSON file. The [asset-description JSON Schema](https://storage.googleapis.com/ai-scene-analysis-demo-content/schemas/asset-description.schema.json) describes the structure of newly written original and translated files.
    *
    * @param filename
-   *        Name of the output json file
+   *        Name of the output JSON file. The [asset-description JSON Schema](https://storage.googleapis.com/ai-scene-analysis-demo-content/schemas/asset-description.schema.json) describes the structure of newly written original and translated files.
    */
   public void setFilename(String filename) {
     this.filename = filename;

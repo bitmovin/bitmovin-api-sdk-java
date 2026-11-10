@@ -49,7 +49,10 @@ public enum OutputType {
   GCS_SERVICE_ACCOUNT("GCS_SERVICE_ACCOUNT"),
   
   
-  CDN("CDN");
+  CDN("CDN"),
+  
+  
+  MOQ("MOQ");
 
   private String value;
 

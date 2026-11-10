@@ -31,6 +31,7 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
   @JsonSubTypes.Type(value = AkamaiMslOutput.class, name = "AKAMAI_MSL"),
   @JsonSubTypes.Type(value = LiveMediaIngestOutput.class, name = "LIVE_MEDIA_INGEST"),
   @JsonSubTypes.Type(value = GcsServiceAccountOutput.class, name = "GCS_SERVICE_ACCOUNT"),
+  @JsonSubTypes.Type(value = MoqOutput.class, name = "MOQ"),
 })
 
 public class Output extends BitmovinResource {
