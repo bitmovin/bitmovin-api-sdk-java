@@ -29,6 +29,7 @@ import com.bitmovin.api.sdk.encoding.encodings.inputStreams.subtitles.SubtitlesA
 import com.bitmovin.api.sdk.encoding.encodings.inputStreams.captions.CaptionsApi;
 import com.bitmovin.api.sdk.encoding.encodings.inputStreams.dolbyAtmos.DolbyAtmosApi;
 import com.bitmovin.api.sdk.encoding.encodings.inputStreams.dolbyVision.DolbyVisionApi;
+import com.bitmovin.api.sdk.encoding.encodings.inputStreams.hdr10Plus.Hdr10PlusApi;
 
 public class InputStreamsApi {
     public final TypeApi type;
@@ -42,6 +43,7 @@ public class InputStreamsApi {
     public final CaptionsApi captions;
     public final DolbyAtmosApi dolbyAtmos;
     public final DolbyVisionApi dolbyVision;
+    public final Hdr10PlusApi hdr10Plus;
 
     private final InputStreamsApiClient apiClient;
 
@@ -64,6 +66,7 @@ public class InputStreamsApi {
         this.captions = new CaptionsApi(clientFactory);
         this.dolbyAtmos = new DolbyAtmosApi(clientFactory);
         this.dolbyVision = new DolbyVisionApi(clientFactory);
+        this.hdr10Plus = new Hdr10PlusApi(clientFactory);
     }
 
     /**

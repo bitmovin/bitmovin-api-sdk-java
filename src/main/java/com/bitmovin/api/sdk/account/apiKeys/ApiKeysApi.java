@@ -52,6 +52,21 @@ public class ApiKeysApi {
             throw buildBitmovinException(ex);
         }
     }
+
+    /**
+     * Create Api Key
+     * 
+     * @param accountApiKeyCreateRequest Optional API key properties. Omitting the body or sending an empty object creates an API key without a name. (optional)
+     * @return AccountApiKey
+     * @throws BitmovinException if fails to make API call
+     */
+    public AccountApiKey create(AccountApiKeyCreateRequest accountApiKeyCreateRequest) throws BitmovinException {
+        try {
+            return this.apiClient.create(accountApiKeyCreateRequest).getData().getResult();
+        } catch (Exception ex) {
+            throw buildBitmovinException(ex);
+        }
+    }
     /**
      * Delete Api Key
      * 
@@ -97,6 +112,9 @@ public class ApiKeysApi {
     interface ApiKeysApiClient { 
         @RequestLine("POST /account/api-keys")
         ResponseEnvelope<AccountApiKey> create() throws BitmovinException;
+
+        @RequestLine("POST /account/api-keys")
+        ResponseEnvelope<AccountApiKey> create(AccountApiKeyCreateRequest accountApiKeyCreateRequest) throws BitmovinException;
    
         @RequestLine("DELETE /account/api-keys/{api_key_id}")
         ResponseEnvelope<BitmovinResponse> delete(@Param(value = "api_key_id") String apiKeyId) throws BitmovinException;

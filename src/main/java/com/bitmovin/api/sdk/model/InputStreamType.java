@@ -49,7 +49,10 @@ public enum InputStreamType {
   DOLBY_ATMOS("DOLBY_ATMOS"),
   
   
-  DOLBY_VISION("DOLBY_VISION");
+  DOLBY_VISION("DOLBY_VISION"),
+  
+  
+  HDR10_PLUS("HDR10_PLUS");
 
   private String value;
 

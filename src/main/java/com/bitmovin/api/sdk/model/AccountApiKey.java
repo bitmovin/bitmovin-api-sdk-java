@@ -12,7 +12,7 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 
 /**
- * AccountApiKey
+ * API key of the account. &#x60;name&#x60; holds the optional name given when the key was created (see &#x60;AccountApiKeyCreateRequest&#x60;); it is &#x60;null&#x60; for keys created without a name and cannot be changed afterwards.
  */
 
 public class AccountApiKey extends BitmovinResource {

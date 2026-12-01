@@ -29,6 +29,7 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
   @JsonSubTypes.Type(value = DvbSubtitleInputStream.class, name = "DVB_SUBTITLE"),
   @JsonSubTypes.Type(value = DolbyAtmosIngestInputStream.class, name = "DOLBY_ATMOS"),
   @JsonSubTypes.Type(value = DolbyVisionInputStream.class, name = "DOLBY_VISION"),
+  @JsonSubTypes.Type(value = Hdr10PlusInputStream.class, name = "HDR10_PLUS"),
 })
 
 public class InputStream extends BitmovinResource {

@@ -87,7 +87,22 @@ public class OrganizationsApi {
      */
     public PaginationResponse<Organization> list() throws BitmovinException {
         try {
-            return this.apiClient.list().getData().getResult();
+            return this.apiClient.list(new QueryMapWrapper()).getData().getResult();
+        } catch (Exception ex) {
+            throw buildBitmovinException(ex);
+        }
+    }
+
+    /**
+     * List Organizations
+     * 
+     * @param queryParams The query parameters for sorting, filtering and paging options (optional)
+     * @return List&lt;Organization&gt;
+     * @throws BitmovinException if fails to make API call
+     */
+    public PaginationResponse<Organization> list(OrganizationListQueryParams queryParams) throws BitmovinException {
+        try {
+            return this.apiClient.list(new QueryMapWrapper(queryParams)).getData().getResult();
         } catch (Exception ex) {
             throw buildBitmovinException(ex);
         }
@@ -116,7 +131,7 @@ public class OrganizationsApi {
         ResponseEnvelope<Organization> get(@Param(value = "organization_id") String organizationId) throws BitmovinException;
    
         @RequestLine("GET /account/organizations")
-        ResponseEnvelope<PaginationResponse<Organization>> list() throws BitmovinException;
+        ResponseEnvelope<PaginationResponse<Organization>> list(@QueryMap QueryMapWrapper queryParams) throws BitmovinException;
    
         @RequestLine("PUT /account/organizations/{organization_id}")
         ResponseEnvelope<Organization> update(@Param(value = "organization_id") String organizationId, UpdateOrganizationRequest updateOrganizationRequest) throws BitmovinException;
