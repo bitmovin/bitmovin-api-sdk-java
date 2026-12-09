@@ -23,6 +23,7 @@ import com.bitmovin.api.sdk.encoding.encodings.live.updateAutoshutdownConfig.Upd
 import com.bitmovin.api.sdk.encoding.encodings.live.heartbeat.HeartbeatApi;
 import com.bitmovin.api.sdk.encoding.encodings.live.heartbeatFinal.HeartbeatFinalApi;
 import com.bitmovin.api.sdk.encoding.encodings.live.hd.HdApi;
+import com.bitmovin.api.sdk.encoding.encodings.live.channel.ChannelApi;
 import com.bitmovin.api.sdk.encoding.encodings.live.esam.EsamApi;
 import com.bitmovin.api.sdk.encoding.encodings.live.insertableContent.InsertableContentApi;
 import com.bitmovin.api.sdk.encoding.encodings.live.scte35Cue.Scte35CueApi;
@@ -33,6 +34,7 @@ public class LiveApi {
     public final HeartbeatApi heartbeat;
     public final HeartbeatFinalApi heartbeatFinal;
     public final HdApi hd;
+    public final ChannelApi channel;
     public final EsamApi esam;
     public final InsertableContentApi insertableContent;
     public final Scte35CueApi scte35Cue;
@@ -52,6 +54,7 @@ public class LiveApi {
         this.heartbeat = new HeartbeatApi(clientFactory);
         this.heartbeatFinal = new HeartbeatFinalApi(clientFactory);
         this.hd = new HdApi(clientFactory);
+        this.channel = new ChannelApi(clientFactory);
         this.esam = new EsamApi(clientFactory);
         this.insertableContent = new InsertableContentApi(clientFactory);
         this.scte35Cue = new Scte35CueApi(clientFactory);

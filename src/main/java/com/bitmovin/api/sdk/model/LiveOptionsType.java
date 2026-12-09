@@ -15,7 +15,12 @@ public enum LiveOptionsType {
   /**
    * HD option live encoding
    */
-  HD("HD");
+  HD("HD"),
+  
+  /**
+   * 24/7 live channel encoding
+   */
+  CHANNEL("CHANNEL");
 
   private String value;
 

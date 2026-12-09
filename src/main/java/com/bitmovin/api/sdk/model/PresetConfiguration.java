@@ -13,16 +13,6 @@ import com.fasterxml.jackson.annotation.JsonValue;
 public enum PresetConfiguration {
   
   /**
-   * supported for H264
-   */
-  LIVE_ULTRAHIGH_QUALITY("LIVE_ULTRAHIGH_QUALITY"),
-  
-  /**
-   * supported for H264
-   */
-  LIVE_VERYHIGH_QUALITY("LIVE_VERYHIGH_QUALITY"),
-  
-  /**
    * supported for H264, H265
    */
   LIVE_HIGH_QUALITY("LIVE_HIGH_QUALITY"),
@@ -36,11 +26,6 @@ public enum PresetConfiguration {
    * supported for H264, H265
    */
   LIVE_LOW_LATENCY("LIVE_LOW_LATENCY"),
-  
-  /**
-   * supported for H264
-   */
-  LIVE_LOWER_LATENCY("LIVE_LOWER_LATENCY"),
   
   /**
    * supported for H264
@@ -66,26 +51,6 @@ public enum PresetConfiguration {
    * supported for H264, H265, VP9
    */
   VOD_SPEED("VOD_SPEED"),
-  
-  /**
-   * supported for H264, H265
-   */
-  VOD_HIGH_SPEED("VOD_HIGH_SPEED"),
-  
-  /**
-   * supported for H264, H265
-   */
-  VOD_VERYHIGH_SPEED("VOD_VERYHIGH_SPEED"),
-  
-  /**
-   * supported for H264, H265
-   */
-  VOD_EXTRAHIGH_SPEED("VOD_EXTRAHIGH_SPEED"),
-  
-  /**
-   * supported for H264, H265
-   */
-  VOD_SUPERHIGH_SPEED("VOD_SUPERHIGH_SPEED"),
   
   /**
    * supported for H264, H265
