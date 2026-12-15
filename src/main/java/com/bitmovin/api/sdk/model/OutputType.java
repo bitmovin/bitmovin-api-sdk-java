@@ -25,9 +25,6 @@ public enum OutputType {
   GCS("GCS"),
   
   
-  FTP("FTP"),
-  
-  
   LOCAL("LOCAL"),
   
   
@@ -35,9 +32,6 @@ public enum OutputType {
   
   
   S3_ROLE_BASED("S3_ROLE_BASED"),
-  
-  
-  SFTP("SFTP"),
   
   
   AKAMAI_MSL("AKAMAI_MSL"),

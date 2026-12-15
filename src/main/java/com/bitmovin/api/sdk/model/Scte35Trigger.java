@@ -18,7 +18,7 @@ public class Scte35Trigger extends BitmovinResponse {
 
 
   /**
-   * The base 64 encoded data for the SCTE trigger (required)
+   * The SCTE-35 trigger: exactly one &#x60;splice_info_section&#x60; with a valid &#x60;CRC_32&#x60;, encoded as standard Base64 (not the URL-safe variant, no whitespace or line breaks). A section is at most 4096 bytes, which is 5464 Base64 characters. (required)
    * @return base64EncodedMetadata
    */
   public String getBase64EncodedMetadata() {
@@ -26,10 +26,10 @@ public class Scte35Trigger extends BitmovinResponse {
   }
 
   /**
-   * The base 64 encoded data for the SCTE trigger (required)
+   * The SCTE-35 trigger: exactly one &#x60;splice_info_section&#x60; with a valid &#x60;CRC_32&#x60;, encoded as standard Base64 (not the URL-safe variant, no whitespace or line breaks). A section is at most 4096 bytes, which is 5464 Base64 characters. (required)
    *
    * @param base64EncodedMetadata
-   *        The base 64 encoded data for the SCTE trigger (required)
+   *        The SCTE-35 trigger: exactly one &#x60;splice_info_section&#x60; with a valid &#x60;CRC_32&#x60;, encoded as standard Base64 (not the URL-safe variant, no whitespace or line breaks). A section is at most 4096 bytes, which is 5464 Base64 characters. (required)
    */
   public void setBase64EncodedMetadata(String base64EncodedMetadata) {
     this.base64EncodedMetadata = base64EncodedMetadata;

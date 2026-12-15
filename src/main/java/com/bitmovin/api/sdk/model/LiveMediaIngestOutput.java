@@ -23,6 +23,9 @@ public class LiveMediaIngestOutput extends Output {
   @JsonProperty("scte35Passthrough")
   private Boolean scte35Passthrough;
 
+  @JsonProperty("id3Passthrough")
+  private Boolean id3Passthrough;
+
 
   /**
    * URL specifying the publishing point for the output. Can use either http or https. (required)
@@ -44,7 +47,7 @@ public class LiveMediaIngestOutput extends Output {
 
 
   /**
-   * Enable passthrough of SCTE-35 messages from input to output. Default is false.
+   * Enable passthrough of SCTE-35 messages to this output. Default is false. This covers the SCTE-35 messages in the input and the messages inserted through the [ESAM media points](#/Encoding/PostEncodingEncodingsLiveEsamMediaPointsByEncodingId) endpoint. 
    * @return scte35Passthrough
    */
   public Boolean getScte35Passthrough() {
@@ -52,13 +55,32 @@ public class LiveMediaIngestOutput extends Output {
   }
 
   /**
-   * Enable passthrough of SCTE-35 messages from input to output. Default is false.
+   * Enable passthrough of SCTE-35 messages to this output. Default is false. This covers the SCTE-35 messages in the input and the messages inserted through the [ESAM media points](#/Encoding/PostEncodingEncodingsLiveEsamMediaPointsByEncodingId) endpoint. 
    *
    * @param scte35Passthrough
-   *        Enable passthrough of SCTE-35 messages from input to output. Default is false.
+   *        Enable passthrough of SCTE-35 messages to this output. Default is false. This covers the SCTE-35 messages in the input and the messages inserted through the [ESAM media points](#/Encoding/PostEncodingEncodingsLiveEsamMediaPointsByEncodingId) endpoint. 
    */
   public void setScte35Passthrough(Boolean scte35Passthrough) {
     this.scte35Passthrough = scte35Passthrough;
+  }
+
+
+  /**
+   * Enable writing ID3 timed metadata to this output. Default is false. Currently, these are only the ID3 tags created by Nielsen watermarking (&#x60;pcmToId3TaggingEnabled&#x60; in the Nielsen watermarking configuration of the encoding). ID3 tags in the input are not passed through. With this flag enabled, the Nielsen tags are no longer written into the audio segments of the muxings. 
+   * @return id3Passthrough
+   */
+  public Boolean getId3Passthrough() {
+    return id3Passthrough;
+  }
+
+  /**
+   * Enable writing ID3 timed metadata to this output. Default is false. Currently, these are only the ID3 tags created by Nielsen watermarking (&#x60;pcmToId3TaggingEnabled&#x60; in the Nielsen watermarking configuration of the encoding). ID3 tags in the input are not passed through. With this flag enabled, the Nielsen tags are no longer written into the audio segments of the muxings. 
+   *
+   * @param id3Passthrough
+   *        Enable writing ID3 timed metadata to this output. Default is false. Currently, these are only the ID3 tags created by Nielsen watermarking (&#x60;pcmToId3TaggingEnabled&#x60; in the Nielsen watermarking configuration of the encoding). ID3 tags in the input are not passed through. With this flag enabled, the Nielsen tags are no longer written into the audio segments of the muxings. 
+   */
+  public void setId3Passthrough(Boolean id3Passthrough) {
+    this.id3Passthrough = id3Passthrough;
   }
 
 
@@ -73,12 +95,13 @@ public class LiveMediaIngestOutput extends Output {
     LiveMediaIngestOutput liveMediaIngestOutput = (LiveMediaIngestOutput) o;
     return Objects.equals(this.publishingPoint, liveMediaIngestOutput.publishingPoint) &&
         Objects.equals(this.scte35Passthrough, liveMediaIngestOutput.scte35Passthrough) &&
+        Objects.equals(this.id3Passthrough, liveMediaIngestOutput.id3Passthrough) &&
         super.equals(o);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(publishingPoint, scte35Passthrough, super.hashCode());
+    return Objects.hash(publishingPoint, scte35Passthrough, id3Passthrough, super.hashCode());
   }
 
   @Override
@@ -88,6 +111,7 @@ public class LiveMediaIngestOutput extends Output {
     sb.append("    ").append(toIndentedString(super.toString())).append("\n");
     sb.append("    publishingPoint: ").append(toIndentedString(publishingPoint)).append("\n");
     sb.append("    scte35Passthrough: ").append(toIndentedString(scte35Passthrough)).append("\n");
+    sb.append("    id3Passthrough: ").append(toIndentedString(id3Passthrough)).append("\n");
     sb.append("}");
     return sb.toString();
   }

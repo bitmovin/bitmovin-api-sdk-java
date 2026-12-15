@@ -26,8 +26,6 @@ import com.bitmovin.api.sdk.encoding.outputs.local.LocalApi;
 import com.bitmovin.api.sdk.encoding.outputs.gcs.GcsApi;
 import com.bitmovin.api.sdk.encoding.outputs.gcsServiceAccount.GcsServiceAccountApi;
 import com.bitmovin.api.sdk.encoding.outputs.azure.AzureApi;
-import com.bitmovin.api.sdk.encoding.outputs.ftp.FtpApi;
-import com.bitmovin.api.sdk.encoding.outputs.sftp.SftpApi;
 import com.bitmovin.api.sdk.encoding.outputs.akamaiMsl.AkamaiMslApi;
 import com.bitmovin.api.sdk.encoding.outputs.akamaiNetstorage.AkamaiNetstorageApi;
 import com.bitmovin.api.sdk.encoding.outputs.liveMediaIngest.LiveMediaIngestApi;
@@ -43,8 +41,6 @@ public class OutputsApi {
     public final GcsApi gcs;
     public final GcsServiceAccountApi gcsServiceAccount;
     public final AzureApi azure;
-    public final FtpApi ftp;
-    public final SftpApi sftp;
     public final AkamaiMslApi akamaiMsl;
     public final AkamaiNetstorageApi akamaiNetstorage;
     public final LiveMediaIngestApi liveMediaIngest;
@@ -69,8 +65,6 @@ public class OutputsApi {
         this.gcs = new GcsApi(clientFactory);
         this.gcsServiceAccount = new GcsServiceAccountApi(clientFactory);
         this.azure = new AzureApi(clientFactory);
-        this.ftp = new FtpApi(clientFactory);
-        this.sftp = new SftpApi(clientFactory);
         this.akamaiMsl = new AkamaiMslApi(clientFactory);
         this.akamaiNetstorage = new AkamaiNetstorageApi(clientFactory);
         this.liveMediaIngest = new LiveMediaIngestApi(clientFactory);

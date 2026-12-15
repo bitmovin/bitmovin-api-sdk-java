@@ -719,7 +719,7 @@ public class H264VideoConfiguration extends VideoConfiguration {
   /**
    * Number of slices per frame.
    * minimum: 1
-   * maximum: 45
+   * maximum: 135
    * @return slices
    */
   public Integer getSlices() {
@@ -729,12 +729,12 @@ public class H264VideoConfiguration extends VideoConfiguration {
   /**
    * Number of slices per frame.
    * minimum: 1
-   * maximum: 45
+   * maximum: 135
    *
    * @param slices
    *        Number of slices per frame.
    *        minimum: 1
-   *        maximum: 45
+   *        maximum: 135
    */
   public void setSlices(Integer slices) {
     this.slices = slices;
